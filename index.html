@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Pakistan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Explore Pakistan</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="tips.html">Travel Tips</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Discover the Beauty of Pakistan</h1>
+
+        <p>
+            Explore beautiful mountains, historical places,
+            amazing culture and unforgettable destinations.
+        </p>
+
+        <a href="destinations.html">Explore Destinations</a>
+    </section>
+
+    <section class="intro">
+        <h2>Welcome to Explore Pakistan</h2>
+        <p>
+            Discover Pakistan's beautiful landscapes,
+            rich history, delicious food and diverse cultures.
+        </p>
+    </section>
+    <section class="information">
+
+    <h2>About Pakistan</h2>
+    <p>Pakistan is a beautiful country located in South Asia. 
+    It is famous for its mountains, rivers, historical places 
+    and beautiful landscapes.</p>
+
+    <h2>Famous Tourist Places</h2>
+    <p>Pakistan has many beautiful tourist places such as 
+    Hunza, Skardu, Murree, Swat, Naran and Kaghan.</p>
+
+    <h2>History of Pakistan</h2>
+    <p>Pakistan became an independent country on 14 August 1947. 
+    Quaid-e-Azam Muhammad Ali Jinnah was the founder of Pakistan.</p>
+
+    <h2>Culture of Pakistan</h2>
+    <p>Pakistan has different cultures, languages, traditional 
+    dresses, music and festivals. Urdu is the national language.</p>
+
+    <h2>Famous Pakistani Foods</h2>
+    <p>Some popular foods are Biryani, Nihari, Karahi, 
+    Chapli Kebab and Haleem.</p>
+
+    <h2>Travel Tips</h2>
+    <p>Always check the weather, keep important documents, 
+    carry necessary items and respect local traditions.</p>
+
+</section>
+
+    
+        <section class="featured">
+    <h2>Popular Destinations</h2>
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search your favourite destination..."
+    onkeyup="searchDestinations()">
+    <p class="section-text">Explore the beautiful places of Pakistan</p>
+
+    <div class="destination-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1566837497312-7be4c6e7a6c6"
+                 alt="Hunza Valley">
+            <h3>Hunza Valley</h3>
+            <p>Discover beautiful mountains and peaceful views.</p>
+            <button class="favorite-btn" onclick="addFavorite(this)">
+    ❤️ Add to Favorites
+</button>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5"
+                 alt="Skardu">
+            <h3>Skardu</h3>
+            <p>Explore lakes and breathtaking landscapes.</p>
+            <button class="favorite-btn" onclick="addFavorite(this)">
+    ❤️ Add to Favorites
+</button>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5"
+                 alt="Lahore">
+            <h3>Lahore</h3>
+            <p>Experience history, culture and delicious food.</p>
+            <button class="favorite-btn" onclick="addFavorite(this)">
+    ❤️ Add to Favorites
+</button>
+        </div>
+
+    </div>
+</section>
+<section class="my-favorites">
+    <h2>❤️ My Favorite Destinations</h2>
+    <ul id="favoriteList"></ul>
+</section>
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Want to explore Pakistan? Contact us for more information.</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+        
+    <footer>
+    <p>© 2026 Explore Pakistan. All Rights Reserved.</p>
+</footer>
+<script src="js/app.js"></script>
+
+</body>
+</html>
